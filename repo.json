@@ -1,6 +1,6 @@
 {
  "name": "阿迪的插件源",
- "description": "阿迪的 jinsb 插件源：DYYY Lite 精简版 2.6（抖音去水印、最高画质、去广告，双击视频复制无水印地址）和 WeChat Lite 1.0（微信液态玻璃 Duo 样式、大标题、Duo 搜索、消息防撤回实验功能）。未在真机验证。",
+ "description": "阿迪的 jinsb 插件源：DYYY Lite 精简版 2.6（抖音去水印、最高画质、去广告，双击视频复制无水印地址）和 WeChat Lite 1.0（微信液态玻璃 Duo 样式、大标题、Duo 搜索、消息防撤回实验功能）。未在真机验证。和微信消息防撤回 1.0（移植自纯情の助手 2.0：对方撤回的消息仍保留在聊天中）。",
  "packages": [
   {
    "id": "com.34306.dyyy-lite-mini",
@@ -23,6 +23,18 @@
    "app": "com.tencent.xin",
    "file": "packages/com.34306.wechat-lite-1.0.json",
    "sha256": "681e43dfeb0ddfe9a10e96a5cf59012c4902bf6bd4e6c0bf7b1fe85f3d265096"
+  },
+  {
+   "id": "cn.chunqing.jinsb",
+   "name": "微信消息防撤回",
+   "version": "1.0",
+   "author": "jinsb 移植（原作 cpdd18 / 纯情の助手）",
+   "description": "在微信里拦截撤回消息：对方撤回的消息仍保留在聊天中。基于纯情の助手 2.0 的防撤回实现做简化移植。",
+   "section": "Apps",
+   "app": "com.tencent.xin",
+   "file": "packages/cn.chunqing.jinsb-1.0.json",
+   "sha256": "1e3d44bc38342e80fd4bbfec7f6c4a65e5c35cc0ec93bdceb56a908f3a07b01c",
+   "icon": "icons/cn.chunqing.jinsb.png"
   }
  ]
 }
