@@ -1,0 +1,28 @@
+{
+ "name": "阿迪的插件源",
+ "description": "阿迪的 jinsb 插件源：DYYY Lite 精简版 2.6（抖音去水印、最高画质、去广告，双击视频复制无水印地址）和 WeChat Lite 1.0（微信液态玻璃 Duo 样式、大标题、Duo 搜索、消息防撤回实验功能）。未在真机验证。",
+ "packages": [
+  {
+   "id": "com.34306.dyyy-lite-mini",
+   "name": "DYYY Lite 精简版",
+   "version": "2.6",
+   "author": "DYYY Lite 精简版（移植自 huami1314/DYYY 3.0.0）",
+   "description": "抖音增强精简版（jinsb JS 版）：只保留去水印、最高画质、去广告三个最轻的功能。2.6 修双击：2.5 的双击钩子被方法存在性检查误判跳过了（方法名、类名没错，继承来的方法查不到），2.6 改成直接注册；想下载哪条就双击那条，无水印原始地址复制到剪贴板，画面上还会弹一行“无水印地址已复制”提示，2 秒消失，打开浏览器粘贴地址就能下载没水印的原片。注意：按钮在 jinsb JS 里接不上点按回调，所以用双击代替；双击完照常点赞，想下载的视频会被顺手点个赞。抖音自带保存存下来的视频还是有 logo 水印，JS 改不了保存流程；隐形水印开了肉眼看不出变化。完整版 41 个开关在 iPhone 16 Pro / iOS 27.0.1 上会冻屏。未在真机验证。",
+   "section": "应用",
+   "app": "com.ss.iphone.ugc.Aweme",
+   "file": "packages/com.34306.dyyy-lite-mini-2.6.json",
+   "sha256": "8300fa370314fd4c9152f7f10c6e201b55e44fb6a8c7c253fab4ea0545864adc"
+  },
+  {
+   "id": "com.34306.wechat-lite",
+   "name": "WeChat Lite",
+   "version": "1.0",
+   "author": "WeChat Lite（钩点来自开源 WCDuoStyle / DKWechatHelper）",
+   "description": "微信增强精简版（jinsb JS 版）：液态玻璃 Duo 样式、大标题导航栏、Duo 样式搜索；消息防撤回是实验功能，默认关，8.0.81 里有没有这个方法还没确认。未在真机验证。",
+   "section": "应用",
+   "app": "com.tencent.xin",
+   "file": "packages/com.34306.wechat-lite-1.0.json",
+   "sha256": "681e43dfeb0ddfe9a10e96a5cf59012c4902bf6bd4e6c0bf7b1fe85f3d265096"
+  }
+ ]
+}
